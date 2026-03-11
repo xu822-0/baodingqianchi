@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>铝合金批发 - 专业型材、门窗、幕墙铝型材一站式采购</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft YaHei", sans-serif;
+        }
+        body {
+            background: #f5f5f5;
+            color: #333;
+        }
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+        ul {
+            list-style: none;
+        }
+
+        /* 顶部导航 */
+        .top-bar {
+            width: 100%;
+            height: 40px;
+            background: #222;
+            color: #fff;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 8%;
+            font-size: 14px;
+        }
+        .nav {
+            width: 100%;
+            height: 90px;
+            background: #fff;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 8%;
+            position: sticky;
+            top: 0;
+            z-index: 999;
+        }
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: #005b96;
+        }
+        .nav-menu {
+            display: flex;
+            gap: 40px;
+            font-size: 18px;
+        }
+        .nav-menu li:hover {
+            color: #005b96;
+            cursor: pointer;
+        }
+
+        /* 超大横幅 */
+        .banner {
+            width: 100%;
+            height: 650px;
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.6)), url("https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=1920&q=80");
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding-left: 8%;
+            color: #fff;
+        }
+        .banner h1 {
+            font-size: 56px;
+            margin-bottom: 20px;
+        }
+        .banner p {
+            font-size: 22px;
+            margin-bottom: 30px;
+        }
+        .banner button {
+            width: 200px;
+            height: 55px;
+            background: #005b96;
+            border: none;
+            color: #fff;
+            font-size: 18px;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        /* 公司优势 */
+        .advantage {
+            padding: 80px 8%;
+            background: #fff;
+        }
+        .advantage h2 {
+            text-align: center;
+            font-size: 40px;
+            margin-bottom: 50px;
+        }
+        .adv-box {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+        }
+        .adv-item {
+            padding: 30px;
+            background: #f9f9f9;
+            border-radius: 10px;
+            text-align: center;
+        }
+        .adv-item h3 {
+            font-size: 24px;
+            margin-bottom: 15px;
+        }
+
+        /* 产品展示 */
+        .product {
+            padding: 80px 8%;
+            background: #f0f4f8;
+        }
+        .product h2 {
+            text-align: center;
+            font-size: 40px;
+            margin-bottom: 50px;
+        }
+        .pro-list {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+        .pro-item {
+            background: #fff;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        .pro-item img {
+            width: 100%;
+            height: 260px;
+            object-fit: cover;
+        }
+        .pro-info {
+            padding: 20px;
+        }
+        .pro-info h3 {
+            font-size: 22px;
+            margin-bottom: 10px;
+        }
+        .pro-info p {
+            color: #666;
+            margin-bottom: 15px;
+        }
+        .pro-info button {
+            padding: 10px 20px;
+            background: #005b96;
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        /* 服务流程 */
+        .process {
+            padding: 80px 8%;
+            background: #fff;
+        }
+        .process h2 {
+            text-align: center;
+            font-size: 40px;
+            margin-bottom: 50px;
+        }
+        .step {
+            display: flex;
+            justify-content: space-between;
+        }
+        .step-item {
+            width: 18%;
+            text-align: center;
+        }
+        .step-num {
+            width: 60px;
+            height: 60px;
+            background: #005b96;
+            color: #fff;
+            border-radius: 50%;
+            line-height: 60px;
+            margin: 0 auto 15px;
+            font-size: 24px;
+        }
+
+        /* 联系我们 */
+        .contact {
+            padding: 80px 8%;
+            background: #222;
+            color: #fff;
+        }
+        .contact h2 {
+            font-size: 40px;
+            margin-bottom: 30px;
+        }
+        .contact-info {
+            display: flex;
+            justify-content: space-between;
+            font-size: 18px;
+            line-height: 2;
+        }
+
+        /* 底部 */
+        .footer {
+            text-align: center;
+            padding: 30px;
+            background: #111;
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="top-bar">
+        <span>全国铝合金批发 · 厂家直供 · 量大价优</span>
+        <span><p>电话：<a href="tel:13733368653"
+                style="color: #ffffff;text-decoration: none;font-weight: bold;">137-3336-8653</a></p></span>
+    </div>
+
+    <div class="nav">
+        <div class="logo">保定千驰商贸有限公司</div>
+        <ul class="nav-menu">
+            <li>首页</li>
+            <li>产品中心</li>
+            <li>关于我们</li>
+            <li>服务流程</li>
+            <li>联系我们</li>
+        </ul>
+    </div>
+
+    <div class="banner">
+        <h1>专业铝合金型材批发</h1>
+        <p>门窗型材 · 幕墙型材 · 工业铝型材 · 全国发货 · 品质保障</p >
+        <button>立即咨询报价</button>
+    </div>
+
+    <div class="advantage">
+        <h2>我们的优势</h2>
+        <div class="adv-box">
+            <div class="adv-item">
+                <h3>厂家直供</h3>
+                <p>自有工厂，省去中间环节，价格更低</p >
+            </div>
+            <div class="adv-item">
+                <h3>规格齐全</h3>
+                <p>上千种型号，满足工程、家装、工业需求</p >
+            </div>
+            <div class="adv-item">
+                <h3>快速发货</h3>
+                <p>现货充足，全国物流，当天发货</p >
+            </div>
+            <div class="adv-item">
+                <h3>品质保障</h3>
+                <p>国标材质，质量检测，售后无忧</p >
+            </div>
+        </div>
+    </div>
+
+    <div class="product">
+        <h2>热销产品</h2>
+        <div class="pro-list">
+            <div class="pro-item">
+                <img src="https://images.unsplash.com/photo-1599974743576-6f098b51faf5?auto=format&fit=crop&w=800&q=80" alt="建筑门窗铝型材"/>
+                <div class="pro-info">
+                    <h3>建筑门窗铝型材</h3>
+                    <p>平开窗、推拉窗、断桥铝，规格齐全</p >
+                    <button>查看详情</button>
+                </div>
+            </div>
+            <div class="pro-item">
+                <img src="https://images.unsplash.com/photo-1613427999889-8e9a31036638?auto=format&fit=crop&w=800&q=80" alt="幕墙铝型材"/>
+                <div class="pro-info">
+                    <h3>幕墙铝型材</h3>
+                    <p>明框、隐框、单元式幕墙，工程专用</p >
+                    <button>查看详情</button>
+                </div>
+            </div>
+            <div class="pro-item">
+                <img src="https://images.unsplash.com/photo-1627161060113-971ef18147a0?auto=format&fit=crop&w=800&q=80" alt="工业铝型材"/>
+                <div class="pro-info">
+                    <h3>金刚网纱窗</h3>
+                    <p>高透金刚网，防蚊防盗防坠落，经久耐用</p >
+                    <button>查看详情</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="process">
+        <h2>服务流程</h2>
+        <div class="step">
+            <div class="step-item">
+                <div class="step-num">1</div>
+                <h3>咨询需求</h3>
+                <p>电话/微信沟通需求</p >
+            </div>
+            <div class="step-item">
+                <div class="step-num">2</div>
+                <h3>报价方案</h3>
+                <p>快速提供报价</p >
+            </div>
+            <div class="step-item">
+                <div class="step-num">3</div>
+                <h3>确认订单</h3>
+                <p>签订合同，支付定金</p >
+            </div>
+            <div class="step-item">
+                <div class="step-num">4</div>
+                <h3>生产发货</h3>
+                <p>工厂生产，物流配送</p >
+            </div>
+            <div class="step-item">
+                <div class="step-num">5</div>
+                <h3>售后保障</h3>
+                <p>全程跟踪，售后无忧</p >
+            </div>
+        </div>
+    </div>
+
+    <div class="contact">
+        <h2>联系我们</h2>
+        <div class="contact-info">
+            <div>
+                <p>电话：134-7325-6762</p >
+                <p>微信：和电话同步</p >
+                <p>地址：河北省保定市清苑区温仁村千驰街</p >
+            </div>
+            <div>
+                <p>营业时间：周一至周日 8:00-22:00</p >
+                <p>承接：工程订单、批发零售、定制加工</p >
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        © 2026 保定千驰商贸有限公司 版权所有
+    </div>
+
+</body>
+</html>
